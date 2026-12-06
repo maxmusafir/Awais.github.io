@@ -470,3 +470,141 @@ footer {
         min-height: 250px;
     }
 }
+
+
+/* =================================
+   PHOTOGRAPHY PORTFOLIO REDESIGN
+================================= */
+
+#photography.photo-portfolio {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+    background: #080808;
+    color: #fff;
+}
+
+/* INTRO */
+
+.photo-intro {
+    text-align: center;
+    padding: 100px 20px 85px;
+    max-width: 850px;
+    margin: auto;
+}
+
+.photo-eyebrow {
+    font-family: Georgia, serif;
+    font-size: 22px;
+    color: #999;
+    margin-bottom: 18px;
+}
+
+.photo-intro h2 {
+    font-size: clamp(38px, 6vw, 64px);
+    line-height: 1.05;
+    font-weight: 750;
+    letter-spacing: -2px;
+    margin: 0 0 18px;
+    color: #fff;
+}
+
+.photo-description {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #999;
+    margin-bottom: 25px;
+}
+
+/* BUTTON */
+
+.photo-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 22px 10px 12px;
+    background: #292929;
+    color: #fff;
+    border-radius: 40px;
+    text-decoration: none;
+    font-size: 13px;
+    transition: 0.3s ease;
+}
+
+.photo-button span {
+    background: #fff;
+    color: #111;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+}
+
+.photo-button:hover {
+    background: #444;
+}
+
+/* MASONRY GALLERY */
+
+.photo-masonry {
+    width: 100%;
+    columns: 4;
+    column-gap: 4px;
+    line-height: 0;
+}
+
+.photo-masonry img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 4px;
+    break-inside: avoid;
+    transition: opacity 0.4s ease;
+}
+
+.photo-masonry img:hover {
+    opacity: 0.85;
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .photo-masonry {
+        columns: 3;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .photo-intro {
+        padding: 75px 18px 60px;
+    }
+
+    .photo-eyebrow {
+        font-size: 17px;
+    }
+
+    .photo-intro h2 {
+        font-size: 38px;
+        letter-spacing: -1px;
+    }
+
+    .photo-description {
+        font-size: 13px;
+    }
+
+    .photo-masonry {
+        columns: 2;
+        column-gap: 3px;
+    }
+
+    .photo-masonry img {
+        margin-bottom: 3px;
+    }
+}
+
